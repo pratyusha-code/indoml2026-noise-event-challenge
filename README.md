@@ -46,7 +46,8 @@ The directory names follow the compute nodes the work was run on, so the scripts
 | `scripts/` | Exploratory data analysis and a class-agnostic energy-detector baseline |
 | `EDA/` | Dataset statistics: events, categories, languages, states and annotation tiers |
 | `codabench/` | Track 1 predictions and submission archives |
-| `*.pdf` | Poster, competition guide, pretrained-model shortlist and the Track 1 final report (regenerate with `track1/make_final_results_report.py`) |
+| `poster/` | IndoML 2026 poster (PDF), with a QR code to the [project page](https://pratyusha-code.github.io/projects/indoml2026/) |
+| `*.pdf` | Competition guide, pretrained-model shortlist and the Track 1 final report (regenerate with `track1/make_final_results_report.py`) |
 
 ## Reproducing
 
