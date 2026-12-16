@@ -1,0 +1,188 @@
+{
+  "checkpoint_validation_metrics_at_0.5": {
+    "event_f1": 0.1977041471865597,
+    "dice": 0.4788234963304558,
+    "score": 0.3382638217585078,
+    "per_class_f1": {
+      "animal": 0.09137055837563453,
+      "vehicle_traffic": 0.215311004784689,
+      "human_non_speech": 0.8076718167288226,
+      "baby_child": 0.10135135135135134,
+      "phone_signal_alarm": 0.16822429906542055,
+      "singing_music": 0.0,
+      "appliance_machine": 0.0
+    },
+    "epoch": 18,
+    "train_loss": 0.04567925167008698,
+    "lr": 0.0005
+  },
+  "threshold_grid": [
+    {
+      "threshold": 0.1,
+      "event_f1": 0.13999669725733327,
+      "dice": 0.4819088943225022,
+      "score": 0.31095279578991775,
+      "per_class_f1": {
+        "animal": 0.05118110236220472,
+        "vehicle_traffic": 0.10082644628099172,
+        "human_non_speech": 0.6932270916334662,
+        "baby_child": 0.0685483870967742,
+        "phone_signal_alarm": 0.055555555555555546,
+        "singing_music": 0.010638297872340427,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.2,
+      "event_f1": 0.1691275860280031,
+      "dice": 0.5054394031404529,
+      "score": 0.337283494584228,
+      "per_class_f1": {
+        "animal": 0.061274509803921566,
+        "vehicle_traffic": 0.14800759013282735,
+        "human_non_speech": 0.7634973721930243,
+        "baby_child": 0.07980049875311722,
+        "phone_signal_alarm": 0.1313131313131313,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.3,
+      "event_f1": 0.19126335865150573,
+      "dice": 0.5044245208792704,
+      "score": 0.3478439397653881,
+      "per_class_f1": {
+        "animal": 0.0783744557329463,
+        "vehicle_traffic": 0.18483904465212875,
+        "human_non_speech": 0.7897897897897899,
+        "baby_child": 0.09917355371900827,
+        "phone_signal_alarm": 0.18666666666666668,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.4,
+      "event_f1": 0.19647781158835947,
+      "dice": 0.4936846701351444,
+      "score": 0.34508124086175196,
+      "per_class_f1": {
+        "animal": 0.08544303797468354,
+        "vehicle_traffic": 0.20495495495495492,
+        "human_non_speech": 0.8078715691351631,
+        "baby_child": 0.09063444108761329,
+        "phone_signal_alarm": 0.18644067796610167,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.5,
+      "event_f1": 0.1977041471865597,
+      "dice": 0.4788234963304558,
+      "score": 0.3382638217585078,
+      "per_class_f1": {
+        "animal": 0.09137055837563453,
+        "vehicle_traffic": 0.215311004784689,
+        "human_non_speech": 0.8076718167288226,
+        "baby_child": 0.10135135135135134,
+        "phone_signal_alarm": 0.16822429906542055,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.6,
+      "event_f1": 0.19467453789234393,
+      "dice": 0.4561164735588546,
+      "score": 0.3253955057255993,
+      "per_class_f1": {
+        "animal": 0.07194244604316545,
+        "vehicle_traffic": 0.225,
+        "human_non_speech": 0.7898510755653614,
+        "baby_child": 0.1347517730496454,
+        "phone_signal_alarm": 0.1411764705882353,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.7,
+      "event_f1": 0.18027084105168859,
+      "dice": 0.42716713612051777,
+      "score": 0.3037189885861032,
+      "per_class_f1": {
+        "animal": 0.06274509803921569,
+        "vehicle_traffic": 0.2351421188630491,
+        "human_non_speech": 0.7717889908256881,
+        "baby_child": 0.08695652173913043,
+        "phone_signal_alarm": 0.10526315789473684,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.8,
+      "event_f1": 0.16707150280092894,
+      "dice": 0.38458262638825985,
+      "score": 0.2758270645945944,
+      "per_class_f1": {
+        "animal": 0.045738045738045734,
+        "vehicle_traffic": 0.20165745856353592,
+        "human_non_speech": 0.7347931873479319,
+        "baby_child": 0.08064516129032258,
+        "phone_signal_alarm": 0.10666666666666666,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    },
+    {
+      "threshold": 0.9,
+      "event_f1": 0.12885526151131133,
+      "dice": 0.30594167751094287,
+      "score": 0.2173984695111271,
+      "per_class_f1": {
+        "animal": 0.04275534441805225,
+        "vehicle_traffic": 0.16152716593245228,
+        "human_non_speech": 0.6240549828178694,
+        "baby_child": 0.04587155963302752,
+        "phone_signal_alarm": 0.02777777777777778,
+        "singing_music": 0.0,
+        "appliance_machine": 0.0
+      }
+    }
+  ],
+  "selected_threshold": 0.3,
+  "best_validation": {
+    "threshold": 0.3,
+    "event_f1": 0.19126335865150573,
+    "dice": 0.5044245208792704,
+    "score": 0.3478439397653881,
+    "per_class_f1": {
+      "animal": 0.0783744557329463,
+      "vehicle_traffic": 0.18483904465212875,
+      "human_non_speech": 0.7897897897897899,
+      "baby_child": 0.09917355371900827,
+      "phone_signal_alarm": 0.18666666666666668,
+      "singing_music": 0.0,
+      "appliance_machine": 0.0
+    }
+  },
+  "local_test": {
+    "threshold": 0.3,
+    "event_f1": 0.1831567932369702,
+    "dice": 0.5147365529590103,
+    "score": 0.34894667309799027,
+    "per_class_f1": {
+      "animal": 0.07170294494238157,
+      "vehicle_traffic": 0.2140468227424749,
+      "human_non_speech": 0.7902702702702702,
+      "baby_child": 0.07449856733524356,
+      "phone_signal_alarm": 0.13157894736842105,
+      "singing_music": 0.0,
+      "appliance_machine": 0.0
+    }
+  },
+  "metric_note": "sed_eval proxy per supplied baseline plan; verify against official Codabench scorer."
+}

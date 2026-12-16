@@ -1,0 +1,44 @@
+{
+  "train": {
+    "clips": 8880,
+    "events": 15875,
+    "hours": 17.388162856111098,
+    "categories": {
+      "human_non_speech": 7411,
+      "vehicle_traffic": 3631,
+      "animal": 2831,
+      "baby_child": 1243,
+      "phone_signal_alarm": 508,
+      "singing_music": 166,
+      "appliance_machine": 85
+    }
+  },
+  "val": {
+    "clips": 1110,
+    "events": 2005,
+    "hours": 2.1925257686111124,
+    "categories": {
+      "human_non_speech": 924,
+      "vehicle_traffic": 465,
+      "animal": 359,
+      "baby_child": 156,
+      "phone_signal_alarm": 70,
+      "singing_music": 18,
+      "appliance_machine": 13
+    }
+  },
+  "test": {
+    "clips": 1111,
+    "events": 2077,
+    "hours": 2.249517296111113,
+    "categories": {
+      "human_non_speech": 1014,
+      "vehicle_traffic": 479,
+      "animal": 340,
+      "baby_child": 144,
+      "phone_signal_alarm": 68,
+      "singing_music": 18,
+      "appliance_machine": 14
+    }
+  }
+}

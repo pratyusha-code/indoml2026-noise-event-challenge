@@ -1,0 +1,63 @@
+{
+  "dataset": "local official strong_labels package",
+  "source_shards": 62,
+  "verified_clips": 11101,
+  "hours": 21.830205920833333,
+  "seed": 43,
+  "split_coverage": {
+    "train": {
+      "clips": 8880,
+      "events": {
+        "animal": 2831,
+        "vehicle_traffic": 3631,
+        "human_non_speech": 7411,
+        "baby_child": 1243,
+        "phone_signal_alarm": 508,
+        "singing_music": 166,
+        "appliance_machine": 85
+      }
+    },
+    "val": {
+      "clips": 1110,
+      "events": {
+        "animal": 359,
+        "vehicle_traffic": 465,
+        "human_non_speech": 924,
+        "baby_child": 156,
+        "phone_signal_alarm": 70,
+        "singing_music": 18,
+        "appliance_machine": 13
+      }
+    },
+    "test": {
+      "clips": 1111,
+      "events": {
+        "animal": 340,
+        "vehicle_traffic": 479,
+        "human_non_speech": 1014,
+        "baby_child": 144,
+        "phone_signal_alarm": 68,
+        "singing_music": 18,
+        "appliance_machine": 14
+      }
+    }
+  },
+  "classes": [
+    "animal",
+    "vehicle_traffic",
+    "human_non_speech",
+    "baby_child",
+    "phone_signal_alarm",
+    "singing_music",
+    "appliance_machine"
+  ],
+  "preprocessing": {
+    "sample_rate": 16000,
+    "seconds": 10,
+    "n_mels": 64,
+    "n_fft": 1024,
+    "hop_length": 320,
+    "fps": 50,
+    "frames": 500
+  }
+}

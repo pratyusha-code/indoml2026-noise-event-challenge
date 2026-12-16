@@ -1,0 +1,12 @@
+{
+  "threshold": 0.2,
+  "median": 15,
+  "minimum_duration": 0.05,
+  "merge_gap": 0.1,
+  "ensemble": "50/50",
+  "clips": 5517,
+  "empty_clips": 163,
+  "events": 10965,
+  "predictions_jsonl": "submissions/ensemble_crnn_50_phase1/predictions.jsonl",
+  "submission_zip": "submissions/ensemble_crnn_50_phase1/submission_track1.zip"
+}

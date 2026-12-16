@@ -1,0 +1,62 @@
+{
+  "source_shards": 182,
+  "verified_clips": 11111,
+  "hours": 21.848382049444446,
+  "seed": 42,
+  "split_coverage": {
+    "train": {
+      "clips": 8888,
+      "events": {
+        "animal": 2884,
+        "vehicle_traffic": 3667,
+        "human_non_speech": 7439,
+        "baby_child": 1215,
+        "phone_signal_alarm": 517,
+        "singing_music": 159,
+        "appliance_machine": 89
+      }
+    },
+    "val": {
+      "clips": 1111,
+      "events": {
+        "animal": 313,
+        "vehicle_traffic": 465,
+        "human_non_speech": 983,
+        "baby_child": 156,
+        "phone_signal_alarm": 61,
+        "singing_music": 29,
+        "appliance_machine": 13
+      }
+    },
+    "test": {
+      "clips": 1112,
+      "events": {
+        "animal": 333,
+        "vehicle_traffic": 443,
+        "human_non_speech": 927,
+        "baby_child": 172,
+        "phone_signal_alarm": 68,
+        "singing_music": 14,
+        "appliance_machine": 10
+      }
+    }
+  },
+  "classes": [
+    "animal",
+    "vehicle_traffic",
+    "human_non_speech",
+    "baby_child",
+    "phone_signal_alarm",
+    "singing_music",
+    "appliance_machine"
+  ],
+  "preprocessing": {
+    "sample_rate": 16000,
+    "seconds": 10,
+    "n_mels": 64,
+    "n_fft": 1024,
+    "hop_length": 320,
+    "fps": 50,
+    "frames": 500
+  }
+}

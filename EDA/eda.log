@@ -1,0 +1,30 @@
+read 20/182 shards
+read 40/182 shards
+read 60/182 shards
+read 80/182 shards
+read 100/182 shards
+read 120/182 shards
+read 140/182 shards
+read 160/182 shards
+read 180/182 shards
+{
+  "parquet_shards": 182,
+  "clips": 90637,
+  "hours": 154.5896853450132,
+  "languages": 59,
+  "states": 30,
+  "districts": 162,
+  "timestamped_events": 106892,
+  "transcripts_available": 90637,
+  "multi_category_clips": 18684,
+  "invalid_timestamp_counts": {
+    "past_clip_end": 3
+  },
+  "duration_seconds": {
+    "mean": 6.140128945596694,
+    "median": 5.6875,
+    "p95": 11.319199999999999,
+    "max": 23.486
+  }
+}
+

@@ -1,0 +1,13 @@
+torch
+torchaudio
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn
+soundfile
+matplotlib
+seaborn
+reportlab
+sed_eval
+huggingface_hub

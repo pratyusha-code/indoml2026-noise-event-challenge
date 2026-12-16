@@ -1,0 +1,68 @@
+{
+  "device": "cpu",
+  "pairs": 695,
+  "checkpoints": {
+    "model_trained_on_dns3.tar": {
+      "input_si_sdr_db": -0.3251810434977981,
+      "blend_scores": {
+        "0.0": {
+          "output_si_sdr_db": -0.3251810434977981,
+          "improvement_db": 0.0
+        },
+        "0.25": {
+          "output_si_sdr_db": 1.434669085402905,
+          "improvement_db": 1.7598501289007031
+        },
+        "0.5": {
+          "output_si_sdr_db": 3.7197285447290027,
+          "improvement_db": 4.044909588226801
+        },
+        "0.75": {
+          "output_si_sdr_db": 6.7323519591729495,
+          "improvement_db": 7.0575330026707475
+        },
+        "1.0": {
+          "output_si_sdr_db": 9.468444610355725,
+          "improvement_db": 9.793625653853523
+        }
+      },
+      "best_alpha": 1.0,
+      "best": {
+        "output_si_sdr_db": 9.468444610355725,
+        "improvement_db": 9.793625653853523
+      },
+      "seconds": 448.38842248916626
+    },
+    "model_trained_on_vctk.tar": {
+      "input_si_sdr_db": -0.3251810434977981,
+      "blend_scores": {
+        "0.0": {
+          "output_si_sdr_db": -0.3251810434977981,
+          "improvement_db": 0.0
+        },
+        "0.25": {
+          "output_si_sdr_db": -0.005968822275224611,
+          "improvement_db": 0.3192122212225735
+        },
+        "0.5": {
+          "output_si_sdr_db": 0.15014668030328954,
+          "improvement_db": 0.4753277238010876
+        },
+        "0.75": {
+          "output_si_sdr_db": -0.015782795400748176,
+          "improvement_db": 0.3093982480970499
+        },
+        "1.0": {
+          "output_si_sdr_db": -0.9967177586929319,
+          "improvement_db": -0.6715367151951338
+        }
+      },
+      "best_alpha": 0.5,
+      "best": {
+        "output_si_sdr_db": 0.15014668030328954,
+        "improvement_db": 0.4753277238010876
+      },
+      "seconds": 447.63593316078186
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "experiment": "r1_official_stft_mask_cpu_tiny",
+  "node": "track1",
+  "device": "cpu",
+  "encoder": "none",
+  "model_parameters": 2432769,
+  "training": {
+    "gold_clips": 100,
+    "rows_scanned": 1580,
+    "decode_errors": 0,
+    "clean_segments": 43,
+    "noise_segments": 3,
+    "simulated_mixtures": 100,
+    "epochs": 3,
+    "batch_size": 4,
+    "input_si_sdr_db": 12.751,
+    "output_si_sdr_db": 16.14,
+    "improvement_db": 3.3902879351761612
+  },
+  "organizer_validation_subset": {
+    "pairs": 50,
+    "input_si_sdr_db": -2.546159082324646,
+    "output_si_sdr_db": -1.979705221511995,
+    "improvement_db": 0.566453860812651
+  },
+  "checkpoint_sha256": "923f33161d0d52fd7f0ed1a12168c80f4f8683fdda2eb915565d1147bb1ff84b",
+  "note": "CPU smoke/control run. Only three strict VAD-filtered noise segments were found from 100 gold clips; use a larger bank and GPU-conditioned model for a competitive submission."
+}

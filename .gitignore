@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+._*
+*.pt
+*.pth
+*.tar
+*.wav
+*.flac
+*.incomplete_backup
+chunks/
+tensorboard/
+cache/
+vendor/

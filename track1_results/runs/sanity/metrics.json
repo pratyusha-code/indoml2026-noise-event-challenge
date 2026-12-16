@@ -1,0 +1,26 @@
+{
+  "all_zero": [
+    0.0,
+    {
+      "animal": 0.0,
+      "vehicle_traffic": 0.0,
+      "human_non_speech": 0.0,
+      "baby_child": 0.0,
+      "phone_signal_alarm": 0.0,
+      "singing_music": 0.0,
+      "appliance_machine": 0.0
+    }
+  ],
+  "always_on": [
+    0.015648679776939244,
+    {
+      "animal": 0.05940594059405941,
+      "vehicle_traffic": 0.01675257731958763,
+      "human_non_speech": 0.0,
+      "baby_child": 0.0015785319652722968,
+      "phone_signal_alarm": 0.0,
+      "singing_music": 0.015789473684210527,
+      "appliance_machine": 0.016014234875444844
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+gpu1: 200/1379
+gpu3: 200/1379
+gpu0: 200/1380
+gpu2: 200/1379
+gpu1: 400/1379
+gpu3: 400/1379
+gpu0: 400/1380
+gpu2: 400/1379
+gpu1: 600/1379
+gpu3: 600/1379
+gpu0: 600/1380
+gpu2: 600/1379
+gpu1: 800/1379
+gpu3: 800/1379
+gpu0: 800/1380
+gpu2: 800/1379
+gpu1: 1000/1379
+gpu3: 1000/1379
+gpu0: 1000/1380
+gpu2: 1000/1379
+gpu1: 1200/1379
+gpu3: 1200/1379
+gpu0: 1200/1380
+gpu2: 1200/1379
+{
+  "checkpoint": "runs/crnn_v1/checkpoints/best.pt",
+  "threshold": 0.3,
+  "median": 9,
+  "merge_gap": 0.1,
+  "clips": 5517,
+  "empty_clips": 228,
+  "events": 11205,
+  "predictions_jsonl": "submissions/crnn_v1_phase1/predictions.jsonl",
+  "submission_zip": "submissions/crnn_v1_phase1/submission_track1.zip"
+}
