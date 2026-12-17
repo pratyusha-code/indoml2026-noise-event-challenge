@@ -77,3 +77,7 @@ The pretrained GTCRN weights are not redistributed. Get them from the [GTCRN rep
 
 - [Pratyusha Mitra](https://github.com/pratyusha-code), IIIT Hyderabad
 - [Seshadri Mazumder](https://github.com/seshadri-c), IIIT Hyderabad
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The competition data and the pretrained GTCRN model keep their own licences.
