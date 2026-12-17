@@ -1,0 +1,12 @@
+{
+  "source": "track1_results/reports/crnn_v1/evaluation.json -> local_test (CRNN v1, seed 42, threshold 0.3)",
+  "per_class_f1": {
+    "animal": 0.07170294494238157,
+    "vehicle_traffic": 0.2140468227424749,
+    "human_non_speech": 0.7902702702702702,
+    "baby_child": 0.07449856733524356,
+    "phone_signal_alarm": 0.13157894736842105,
+    "singing_music": 0.0,
+    "appliance_machine": 0.0
+  }
+}
